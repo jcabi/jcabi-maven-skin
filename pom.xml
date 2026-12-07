@@ -76,6 +76,9 @@
       </plugin>
       <plugin>
         <artifactId>maven-invoker-plugin</artifactId>
+        <configuration>
+          <localRepositoryPath>${settings.localRepository}</localRepositoryPath>
+        </configuration>
         <dependencies>
           <dependency>
             <groupId>com.jcabi</groupId>
